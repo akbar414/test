@@ -948,7 +948,7 @@ text-decoration-line: line-through;
     flex-direction: row;
     align-items: center;
 }
-.event-details-box{
+.events-frame .event-details-box{
     margin-left: 150px;
     position: relative;
     width: 334px;
@@ -958,7 +958,7 @@ text-decoration-line: line-through;
     flex-direction: column;
     justify-content: space-between;
 }
-.box-time-box{
+.events-frame .box-time-box{
    
     position: relative;
     width: 333px;
@@ -967,7 +967,7 @@ text-decoration-line: line-through;
     justify-content: space-between;
 
 }
-.date-time-box strong{
+.events-frame .date-time-box strong{
     color: rgba(255, 255, 255, 1);
 
 font-family: "Jost";
@@ -978,7 +978,7 @@ line-height: 40px;
 letter-spacing: 0%;
 text-align: left;
 }
-.date-time-box p{
+.events-frame .date-time-box p{
     color: rgba(255, 255, 255, 1);
 
 font-family: "Jost";
@@ -989,7 +989,7 @@ line-height: 28px;
 letter-spacing: 0%;
 text-align: left;
 }
-.event-details-box span{
+.events-frame .event-details-box span{
     color: rgba(255, 255, 255, 1);
 
 font-family: "Jost";
@@ -999,7 +999,8 @@ font-weight: 500;
 line-height: 40px;
 letter-spacing: 0%;
 text-align: left;
-}.event-details-box a{
+}
+.events-frame .event-details-box a{
     position: relative;
     width: 142px;
     height: 52px;
@@ -1023,7 +1024,7 @@ border: 1px solid rgba(255, 255, 255, 1);
 border-radius: 6px;
 background: rgba(255, 255, 255, 1);
 }
-.box-events-box{
+.events-frame .box-events-box{
     
     margin-left: 9px;
 position: relative;
@@ -1035,12 +1036,12 @@ flex-direction: column;
 border-radius: 6px;
 background: rgba(255, 255, 255, 1);
 }
-.box-event-details{
+.events-frame .box-event-details{
     padding: 0px 17px 10px 17px;
     position: relative;
     box-sizing: border-box;
 }
-.box-event-image-box{
+.events-frame .box-event-image-box{
     position: relative;
     width: auto;
     height: 220px;
@@ -1048,7 +1049,7 @@ background: rgba(255, 255, 255, 1);
     justify-content: center;
     align-items: center;
 }
-.event-brand-name{
+.events-frame .event-brand-name{
     color: rgba(98, 105, 116, 1);
 
 font-family: "Jost";
@@ -1060,7 +1061,7 @@ letter-spacing: 0%;
 text-align: left;
 text-transform: uppercase;
 }
-.event-product-desc{
+.events-frame .event-product-desc{
     color: rgba(4, 30, 66, 1);
 
 font-family: "Jost";
@@ -1076,7 +1077,7 @@ display: -webkit-box;
     -webkit-box-orient: vertical;
     overflow: hidden;
 }
-.event-review-box span{
+.events-frame .event-review-box span{
     margin-left: 10px;
     color: rgba(98, 105, 116, 1);
 
@@ -1088,13 +1089,13 @@ line-height: 22px;
 letter-spacing: 0%;
 text-align: left;
 }
-.event-price-box{
+.events-frame .event-price-box{
     position: relative;
     width: 88px;
     height: auto;
 
 }
-.event-price-box strong{
+.events-frame .event-price-box strong{
 color: rgba(4, 30, 66, 1);
 
 font-family: "Jost";
@@ -1105,7 +1106,7 @@ line-height: 28px;
 letter-spacing: 0%;
 text-align: left;
 }
-.event-price-box span{
+.events-frame .event-price-box span{
     margin-left: 10px;
     color: rgba(98, 105, 116, 1);
 
@@ -1118,7 +1119,7 @@ letter-spacing: 0%;
 text-align: left;
 text-decoration-line: line-through;
 }
-.next-button-box-oppsite{
+.events-frame .next-button-box-oppsite{
     margin-left: 8px;
     position: relative;
     
